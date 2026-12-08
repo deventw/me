@@ -61,7 +61,7 @@ const en = {
     greeting: "Hi, I'm Deven.",
     headline: ["I build web and mobile", "products, end to end."],
     intro:
-      "Full-stack developer in Hong Kong. By day I build custom business software as an analyst programmer. Outside of work I design and ship my own iOS apps.",
+      "Full-stack developer in Hong Kong. I've built custom business software as an analyst programmer, and I design and ship my own iOS apps.",
     cta: "Get in touch",
     secondary: "See my work",
   },
@@ -239,7 +239,7 @@ const zh: LocaleData = {
     greeting: "你好，我是 Deven。",
     headline: ["從構想到上線，", "一手做好網頁和 App。"],
     intro:
-      "香港的全端開發者。白天以分析程式員的身分開發企業客製化系統；工作之外，我也設計並推出自己的 iOS App。",
+      "香港的全端開發者。做過企業客製化系統的需求分析與開發，也設計並推出自己的 iOS App。",
     cta: "聯絡我",
     secondary: "看看作品",
   },
@@ -368,7 +368,7 @@ const ko: LocaleData = {
     greeting: "안녕하세요, Deven이에요.",
     headline: ["웹과 모바일 제품을", "처음부터 끝까지 만들어요."],
     intro:
-      "홍콩에서 일하는 풀스택 개발자예요. 낮에는 분석 프로그래머로 기업 맞춤형 소프트웨어를 만들고, 일 밖에서는 제 iOS 앱을 직접 디자인하고 출시해요.",
+      "홍콩에서 일하는 풀스택 개발자예요. 분석 프로그래머로 기업 맞춤형 소프트웨어를 만들어 왔고, 제 iOS 앱도 직접 디자인하고 출시해요.",
     cta: "연락하기",
     secondary: "작업 보기",
   },
