@@ -178,7 +178,7 @@ const en = {
   ],
   experience: [
     {
-      period: "Aug 2025 — Now",
+      period: "Mar 2025 — Sep 2026",
       title: "Analyst Programmer",
       org: "Custom software development",
       description: "Requirements analysis, system design and development for custom business and enterprise software.",
@@ -320,7 +320,7 @@ const zh: LocaleData = {
   experience: [
     {
       ...en.experience[0]!,
-      period: "2025.08 — 現在",
+      period: "2025.03 — 2026.09",
       title: "分析程式員",
       org: "企業客製化軟體開發",
       description: "負責企業客製化系統的需求分析、系統設計與開發。",
@@ -448,10 +448,10 @@ const ko: LocaleData = {
   experience: [
     {
       ...en.experience[0]!,
-      period: "2025.08 — 현재",
+      period: "2025.03 — 2026.09",
       title: "분석 프로그래머",
       org: "기업 맞춤형 소프트웨어 개발",
-      description: "기업 맞춤형 시스템의 요구사항 분석, 시스템 설계, 개발을 맡고 있어요.",
+      description: "기업 맞춤형 시스템의 요구사항 분석, 시스템 설계, 개발을 맡았어요.",
     },
     {
       ...en.experience[1]!,
